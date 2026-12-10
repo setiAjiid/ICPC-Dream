@@ -1,0 +1,7 @@
+# Editor / extension settings
+.vscode/
+.cph/
+
+# Compiled outputs
+*.exe
+*.o
