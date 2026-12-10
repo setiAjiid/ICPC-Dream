@@ -20,8 +20,11 @@ Files are named `Platform_Contest_Problem.cpp`, so a solution can be traced back
 | [0009](Day_0009) | Contest | CF Round 1023 Div. 2 A · CF Round 1025 Div. 2 A, B |
 | [0010](Day_0010) | Graphs (BFS/DFS) | CSES Building Roads, Counting Rooms, Labyrinth |
 | [0011](Day_0011) | Graphs (BFS, bipartite, cycles) | CSES Building Teams, Message Route, Round Trip |
+| [0012](Day_0012) | Warm-up after break | CSES Sliding Window Sum |
 
-**30 solutions** across AtCoder, Codeforces, and CSES.
+**31 solutions** across AtCoder, Codeforces, and CSES.
+
+> **Note on Day 0012:** After Day 0011 (May 2025) the log paused for a long break. Day 0012 (December 2026) restarts it with a warm-up, going back over some fundamentals from the earlier days before moving on. Days 0000–0011 stay as they are: the earlier work and its history are kept, not redone.
 
 ## Platforms
 
